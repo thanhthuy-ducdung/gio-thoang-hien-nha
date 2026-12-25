@@ -1,0 +1,557 @@
+{
+  "canvas": [
+    3328,
+    1872
+  ],
+  "fps": 48,
+  "loop": false,
+  "origin": "top-left",
+  "units": "px",
+  "background": "2_a.png",
+  "frames": [
+    {
+      "file": "trai_sang_phai/0001.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0002.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0003.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0004.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0005.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0006.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0007.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0008.png",
+      "x": 0,
+      "y": 781,
+      "width": 71,
+      "height": 794
+    },
+    {
+      "file": "trai_sang_phai/0009.png",
+      "x": 0,
+      "y": 312,
+      "width": 248,
+      "height": 1478
+    },
+    {
+      "file": "trai_sang_phai/0010.png",
+      "x": 0,
+      "y": 0,
+      "width": 447,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0011.png",
+      "x": 0,
+      "y": 0,
+      "width": 662,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0012.png",
+      "x": 0,
+      "y": 0,
+      "width": 892,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0013.png",
+      "x": 0,
+      "y": 0,
+      "width": 1136,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0014.png",
+      "x": 0,
+      "y": 0,
+      "width": 1393,
+      "height": 1846
+    },
+    {
+      "file": "trai_sang_phai/0015.png",
+      "x": 0,
+      "y": 0,
+      "width": 1657,
+      "height": 1819
+    },
+    {
+      "file": "trai_sang_phai/0016.png",
+      "x": 0,
+      "y": 0,
+      "width": 1926,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0017.png",
+      "x": 0,
+      "y": 0,
+      "width": 2202,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0018.png",
+      "x": 73,
+      "y": 0,
+      "width": 2405,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0019.png",
+      "x": 318,
+      "y": 0,
+      "width": 2435,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0020.png",
+      "x": 568,
+      "y": 0,
+      "width": 2456,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0021.png",
+      "x": 821,
+      "y": 0,
+      "width": 2469,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0022.png",
+      "x": 1076,
+      "y": 0,
+      "width": 2252,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0023.png",
+      "x": 1332,
+      "y": 0,
+      "width": 1996,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0024.png",
+      "x": 1587,
+      "y": 0,
+      "width": 1741,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0025.png",
+      "x": 1822,
+      "y": 0,
+      "width": 1506,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0026.png",
+      "x": 2048,
+      "y": 0,
+      "width": 1280,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0027.png",
+      "x": 2268,
+      "y": 0,
+      "width": 1060,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0028.png",
+      "x": 2483,
+      "y": 0,
+      "width": 845,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0029.png",
+      "x": 2687,
+      "y": 0,
+      "width": 641,
+      "height": 1872
+    },
+    {
+      "file": "trai_sang_phai/0030.png",
+      "x": 2879,
+      "y": 31,
+      "width": 449,
+      "height": 1841
+    },
+    {
+      "file": "trai_sang_phai/0031.png",
+      "x": 3058,
+      "y": 309,
+      "width": 270,
+      "height": 1563
+    },
+    {
+      "file": "trai_sang_phai/0032.png",
+      "x": 3218,
+      "y": 1624,
+      "width": 110,
+      "height": 248
+    },
+    {
+      "file": "trai_sang_phai/0033.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0034.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0035.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0036.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0037.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "trai_sang_phai/0038.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0001.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0002.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0003.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0004.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0005.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0006.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0007.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0008.png",
+      "x": 3214,
+      "y": 752,
+      "width": 114,
+      "height": 1120
+    },
+    {
+      "file": "phai_sang_trai/0009.png",
+      "x": 3031,
+      "y": 135,
+      "width": 297,
+      "height": 1737
+    },
+    {
+      "file": "phai_sang_trai/0010.png",
+      "x": 2832,
+      "y": 0,
+      "width": 496,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0011.png",
+      "x": 2619,
+      "y": 0,
+      "width": 709,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0012.png",
+      "x": 2394,
+      "y": 0,
+      "width": 934,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0013.png",
+      "x": 2161,
+      "y": 0,
+      "width": 1167,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0014.png",
+      "x": 1920,
+      "y": 0,
+      "width": 1408,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0015.png",
+      "x": 1653,
+      "y": 0,
+      "width": 1675,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0016.png",
+      "x": 1383,
+      "y": 0,
+      "width": 1945,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0017.png",
+      "x": 1111,
+      "y": 0,
+      "width": 2217,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0018.png",
+      "x": 839,
+      "y": 0,
+      "width": 2434,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0019.png",
+      "x": 571,
+      "y": 0,
+      "width": 2452,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0020.png",
+      "x": 306,
+      "y": 0,
+      "width": 2460,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0021.png",
+      "x": 46,
+      "y": 0,
+      "width": 2459,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0022.png",
+      "x": 0,
+      "y": 0,
+      "width": 2243,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0023.png",
+      "x": 0,
+      "y": 0,
+      "width": 1980,
+      "height": 1814
+    },
+    {
+      "file": "phai_sang_trai/0024.png",
+      "x": 0,
+      "y": 0,
+      "width": 1720,
+      "height": 1818
+    },
+    {
+      "file": "phai_sang_trai/0025.png",
+      "x": 0,
+      "y": 0,
+      "width": 1466,
+      "height": 1850
+    },
+    {
+      "file": "phai_sang_trai/0026.png",
+      "x": 0,
+      "y": 0,
+      "width": 1219,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0027.png",
+      "x": 0,
+      "y": 0,
+      "width": 979,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0028.png",
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0029.png",
+      "x": 0,
+      "y": 0,
+      "width": 542,
+      "height": 1872
+    },
+    {
+      "file": "phai_sang_trai/0030.png",
+      "x": 0,
+      "y": 91,
+      "width": 347,
+      "height": 1704
+    },
+    {
+      "file": "phai_sang_trai/0031.png",
+      "x": 0,
+      "y": 404,
+      "width": 169,
+      "height": 1233
+    },
+    {
+      "file": "phai_sang_trai/0032.png",
+      "x": 0,
+      "y": 1021,
+      "width": 10,
+      "height": 290
+    },
+    {
+      "file": "phai_sang_trai/0033.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0034.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0035.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0036.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0037.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "file": "phai_sang_trai/0038.png",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    }
+  ],
+  "reference": "2_quat.png",
+  "directions": {
+    "trai_sang_phai": [
+      1,
+      38
+    ],
+    "phai_sang_trai": [
+      39,
+      76
+    ]
+  },
+  "frames_per_direction": 38
+}
