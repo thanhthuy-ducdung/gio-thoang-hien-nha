@@ -1,0 +1,227 @@
+{
+  "canvas": [
+    3328,
+    1872
+  ],
+  "fps": 48,
+  "loop": false,
+  "origin": "top-left",
+  "units": "px",
+  "background": "3_b.png",
+  "frames": [
+    {
+      "file": "0001.png",
+      "x": 671,
+      "y": 405,
+      "width": 555,
+      "height": 583
+    },
+    {
+      "file": "0002.png",
+      "x": 671,
+      "y": 407,
+      "width": 555,
+      "height": 583
+    },
+    {
+      "file": "0003.png",
+      "x": 672,
+      "y": 410,
+      "width": 554,
+      "height": 583
+    },
+    {
+      "file": "0004.png",
+      "x": 672,
+      "y": 412,
+      "width": 554,
+      "height": 583
+    },
+    {
+      "file": "0005.png",
+      "x": 671,
+      "y": 406,
+      "width": 555,
+      "height": 583
+    },
+    {
+      "file": "0006.png",
+      "x": 668,
+      "y": 390,
+      "width": 558,
+      "height": 584
+    },
+    {
+      "file": "0007.png",
+      "x": 662,
+      "y": 367,
+      "width": 561,
+      "height": 584
+    },
+    {
+      "file": "0008.png",
+      "x": 652,
+      "y": 339,
+      "width": 565,
+      "height": 592
+    },
+    {
+      "file": "0009.png",
+      "x": 639,
+      "y": 306,
+      "width": 568,
+      "height": 607
+    },
+    {
+      "file": "0010.png",
+      "x": 618,
+      "y": 282,
+      "width": 574,
+      "height": 629
+    },
+    {
+      "file": "0011.png",
+      "x": 597,
+      "y": 255,
+      "width": 580,
+      "height": 634
+    },
+    {
+      "file": "0012.png",
+      "x": 575,
+      "y": 232,
+      "width": 583,
+      "height": 633
+    },
+    {
+      "file": "0013.png",
+      "x": 552,
+      "y": 215,
+      "width": 585,
+      "height": 625
+    },
+    {
+      "file": "0014.png",
+      "x": 533,
+      "y": 198,
+      "width": 583,
+      "height": 620
+    },
+    {
+      "file": "0015.png",
+      "x": 518,
+      "y": 187,
+      "width": 583,
+      "height": 615
+    },
+    {
+      "file": "0016.png",
+      "x": 513,
+      "y": 183,
+      "width": 582,
+      "height": 614
+    },
+    {
+      "file": "0017.png",
+      "x": 514,
+      "y": 184,
+      "width": 582,
+      "height": 614
+    },
+    {
+      "file": "0018.png",
+      "x": 516,
+      "y": 186,
+      "width": 583,
+      "height": 615
+    },
+    {
+      "file": "0019.png",
+      "x": 520,
+      "y": 188,
+      "width": 583,
+      "height": 617
+    },
+    {
+      "file": "0020.png",
+      "x": 524,
+      "y": 192,
+      "width": 583,
+      "height": 617
+    },
+    {
+      "file": "0021.png",
+      "x": 528,
+      "y": 195,
+      "width": 584,
+      "height": 618
+    },
+    {
+      "file": "0022.png",
+      "x": 532,
+      "y": 198,
+      "width": 583,
+      "height": 619
+    },
+    {
+      "file": "0023.png",
+      "x": 535,
+      "y": 200,
+      "width": 583,
+      "height": 620
+    },
+    {
+      "file": "0024.png",
+      "x": 536,
+      "y": 201,
+      "width": 583,
+      "height": 620
+    },
+    {
+      "file": "0025.png",
+      "x": 535,
+      "y": 201,
+      "width": 584,
+      "height": 620
+    },
+    {
+      "file": "0026.png",
+      "x": 535,
+      "y": 200,
+      "width": 583,
+      "height": 620
+    },
+    {
+      "file": "0027.png",
+      "x": 534,
+      "y": 199,
+      "width": 583,
+      "height": 620
+    },
+    {
+      "file": "0028.png",
+      "x": 533,
+      "y": 198,
+      "width": 583,
+      "height": 620
+    },
+    {
+      "file": "0029.png",
+      "x": 533,
+      "y": 198,
+      "width": 583,
+      "height": 620
+    }
+  ],
+  "che_dau_cu.png": {
+    "x": 488,
+    "y": 160,
+    "width": 786,
+    "height": 806
+  },
+  "layer_order": [
+    "3_b.png",
+    "che_dau_cu.png",
+    "frames"
+  ]
+}
